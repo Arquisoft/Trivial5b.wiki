@@ -6,4 +6,4 @@ Este es el Wiki del desarrollo del proyecto Trivial5b
 * [Planteamiento del problema](https://github.com/Arquisoft/Trivial5b/wiki/Planteamiento-del-problema.)
 * [Metodología usada](https://github.com/Arquisoft/Trivial5b/wiki/Metodolog%C3%ADa)
 * [Stakeholders](https://github.com/Arquisoft/Trivial5b/wiki/Stakeholders)
-* [Identificación inicial de los atributos de calidad.]()
+* [Identificación inicial de los atributos de calidad.](https://github.com/Arquisoft/Trivial5b/wiki/Atributos-de-calidad)
