@@ -1,0 +1,1 @@
+Se va a realizar un estudio de la arquitectura siguiendo el método de ADD (Atribute-Driven Design).
