@@ -1,6 +1,4 @@
-Identificación de los interesados (stakeholders).
-
-## 3. Identificación de los interesados (Stakeholders)
+## Identificación de los interesados (Stakeholders)
 
 ### 3.1. Responsables de la empresa NoGame:
 
