@@ -8,6 +8,10 @@ La finalidad de este primer prototipo será transformar las preguntas en formato
 
 La compañía se está planteando trabajar con más formatos, como el QTI, esta ampliación será opcional.
 
+## 1.1.	Características adicionales.
+La aplicación debe ser fácil de utilizar y se considera importante utilizar datos en formatos que puedan ser reutilizados por otros sistemas o juegos posteriores.
+La actualización de los datos en tiempo real no se considera necesaria.  
+
 El material a entregar consta de:
 
 * Documentación de la arquitectura.
