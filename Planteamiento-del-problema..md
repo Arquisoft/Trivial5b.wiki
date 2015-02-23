@@ -14,6 +14,8 @@ El material a entregar consta de:
 * Codigo fuente del sistema y código de prueba.
 * Manual de usuario y del sistema.
 
-### 1.1. Elementos de la aplicación:
+## 2. Metodología usada:
 
+Se va a realizar un estudio de la arquitectura siguiendo el método de ADD (Atribute-Driven Design).
 
+## 3. Identificación de los interesados (Stakeholders)
