@@ -9,3 +9,4 @@ Este es el Wiki del desarrollo del proyecto Trivial5b
 * [Identificación inicial de los atributos de calidad.](https://github.com/Arquisoft/Trivial5b/wiki/Atributos-de-calidad)
 * [Descripción de negocio de la solución](https://github.com/Arquisoft/Trivial5b/wiki/Primer-acercamiento-a-la-soluci%C3%B3n)
 * [Escenarios de calidad](https://github.com/Arquisoft/Trivial5b/wiki/Escenarios-de-calidad)
+* Cuestiones a revisar
