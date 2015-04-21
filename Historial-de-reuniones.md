@@ -11,3 +11,5 @@
 * [Reunión 17-03-2015](https://github.com/Arquisoft/Trivial5b/wiki/V-Reuni%C3%B3n-17-03-2015)
 
 * [Reunión 24-03-2015](https://github.com/Arquisoft/Trivial5b/wiki/VI-Reuni%C3%B3n-24-03-2015)
+
+* [Reunión 21-04-2015](https://github.com/Arquisoft/Trivial5b/wiki/VI-Reuni%C3%B3n-21-04-2015)
